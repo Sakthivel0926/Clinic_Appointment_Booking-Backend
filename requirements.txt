@@ -5,6 +5,7 @@ django-cors-headers
 python-dotenv
 google-auth
 certifi
+requests
 pymysql
 dj-database-url
 psycopg2-binary
