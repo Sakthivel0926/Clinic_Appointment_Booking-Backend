@@ -1,0 +1,28 @@
+# Environment files
+.env
+
+# Node modules
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Virtual environments
+venv/
+.env/
